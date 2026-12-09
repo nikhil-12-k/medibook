@@ -1,0 +1,5 @@
+[build]
+  # Install dependencies before building so tsc and vite are always available,
+  # even when the build runs without a separate install step.
+  command = "npm install --no-audit --no-fund && npm run build"
+  publish = "dist"
